@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\models\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:models\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\models\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:models\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|c:\\users\\mettage\\source\\repos\\arkanoid\\models\\brick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4665580F-8FED-4D66-96BB-E113D061A70E}|Arkanoid.csproj|solutionrelative:models\\brick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameEngine.cs",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Services\\GameEngine.cs",
+              "RelativeDocumentMoniker": "Services\\GameEngine.cs",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Services\\GameEngine.cs",
+              "RelativeToolTip": "Services\\GameEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:09:31.598Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Paddle.cs",
+              "RelativeDocumentMoniker": "Models\\Paddle.cs",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Paddle.cs",
+              "RelativeToolTip": "Models\\Paddle.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:58:43.098Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T18:52:58.022Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ball.cs",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Ball.cs",
+              "RelativeDocumentMoniker": "Models\\Ball.cs",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Ball.cs",
+              "RelativeToolTip": "Models\\Ball.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:47:17.814Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Brick.cs",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Brick.cs",
+              "RelativeDocumentMoniker": "Models\\Brick.cs",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Models\\Brick.cs",
+              "RelativeToolTip": "Models\\Brick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:34:10.629Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T18:15:26.558Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mettage\\source\\repos\\Arkanoid\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwJQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:15:26.879Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
